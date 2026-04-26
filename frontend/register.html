@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register - Scholarship System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🎓 Scholarship Recommender</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <div class="form-container">
+    <h2>Create Your Account</h2>
+
+    <form>
+  <input type="text" id="firstName" placeholder="First Name" />
+  <input type="text" id="lastName" placeholder="Last Name" />
+  <input type="email" id="email" placeholder="Email" />
+  <input type="text" id="phone" placeholder="Phone" />
+  <input type="password" id="password" placeholder="Password" />
+  <input type="password" id="confirmPassword" placeholder="Confirm Password" />
+
+  <button type="button" onclick="register()">Register</button>
+</form>
+    <p class="form-footer">
+      Already have an account? <a href="login.html">Login</a>
+    </p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

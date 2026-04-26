@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Matched Scholarships</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="loadMatchedScholarships()">
+
+  <nav class="navbar">
+    <div class="logo">🎓 Scholarship Recommender</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+
+  <div class="dashboard-container">
+    <h2 id="welcomeText">Here are your matched scholarships</h2>
+    <p class="sub-text">Based on your profile</p>
+
+    <div id="scholarshipContainer" class="scholarship-grid"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
